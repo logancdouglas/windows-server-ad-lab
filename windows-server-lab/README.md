@@ -28,6 +28,7 @@ A virtualized Windows domain environment built in VirtualBox to practice core sy
 | [Join a client to the domain](runbooks/join-to-domain.md) | Joining Windows 11 to `lab.local` and verifying it |
 
 | [Create and link a GPO](runbooks/create-and-link-gpo.md) | Blocking Control Panel for an OU with Group Policy |
+
 | [Create a DHCP scope](runbooks/create-dhcp-scope.md) | Configuring and activating a scope with DNS options |
 
 ## Skills demonstrated
