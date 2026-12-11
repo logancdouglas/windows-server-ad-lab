@@ -15,10 +15,15 @@ A virtualized Windows domain environment built in VirtualBox to practice core sy
 | Item | Value |
 
 | Hypervisor | Oracle VirtualBox |
+
 | Domain controller | DC01, Windows Server 2022, `192.168.10.10` (static) |
+
 | Client | CLIENT01, Windows 11 Enterprise (90-day free-trial) |
+
 | Domain | `lab.local` |
+
 | Network | VirtualBox Host-Only, `192.168.10.0/24` |
+
 | DHCP scope | `192.168.10.100-200` |
 
 ## Runbooks
